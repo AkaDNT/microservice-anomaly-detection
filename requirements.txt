@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+networkx
+pyarrow
+tqdm
+jupyter
+ipykernel
+streamlit

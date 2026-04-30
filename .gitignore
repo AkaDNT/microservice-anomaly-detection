@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/raw/
+data/interim/
+data/processed/
+
+.ipynb_checkpoints/
+.DS_Store
+
+reports/figures/*.png
+reports/results/*.csv
+reports/results/*.json
+
+*.log
+.env
