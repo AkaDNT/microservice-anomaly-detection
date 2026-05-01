@@ -8,3 +8,6 @@ tqdm
 jupyter
 ipykernel
 streamlit
+pyspark
+pyarrow
+pandas
