@@ -1,0 +1,11 @@
+case_id,has_structured_log,structured_log_file_count,monitoring_dir_count,trace_dir_count,is_multimodal_mvp_case
+case_01_admin_basic_info_spring_1_5_22,True,1,1,1,True
+case_02_auth_mongo_4_4_15_20220713,True,1,1,1,True
+case_03_auth_mongo_5_0_9_20220706,True,1,1,1,True
+case_04_auth_mongodb_4_4_15_20220727,True,1,0,0,False
+case_05_order_springboot_2_7_1_20220711,True,1,1,1,True
+case_06_order_mongodb_driver_3_0_4_20220713,True,1,1,1,True
+case_07_order_mongodb_4_2_2_20220712,True,1,1,1,True
+case_08_order_mongodb_4_4_15_20220712,True,1,1,1,True
+case_09_order_springdata_mongodb_1_5_22_20220711,True,1,1,1,True
+case_10_order_springdata_mongodb_2_0_0_20220711,True,1,1,1,True
